@@ -6,7 +6,7 @@
     <title>My First Web Page</title>
 </head>
 <body>
-    <h1>Welcome to My Website</h1>
+    <h1>Welcome to My new Website</h1>
     <p>HTML stands for <strong>HyperText Markup Language</strong>. It structures content on the web.</p>
     <h2>Common Elements</h2>
     <ul>
